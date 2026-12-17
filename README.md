@@ -6,7 +6,6 @@ Ejercicio de clase: una **tienda web** sencilla y un **agente de IA** que contes
 
 | Carpeta / archivo | Para qué sirve |
 |---|---|
-| `ejemplo-basico/` | Versión mínima para hacer en clase paso a paso (3 archivos) |
 | `web/productos.json` | **Los datos**: la lista de productos de la tienda |
 | `web/index.html` | **La página**: lo que ve el cliente en el navegador |
 | `tienda.mjs` | **El servidor** ("camarero"): sirve la web en `http://localhost:8080` |
@@ -42,16 +41,6 @@ node tienda.mjs
 # Consola 2: el agente
 node agente.mjs
 ```
-
-### Ejemplo básico (para clase)
-
-```bash
-cd ejemplo-basico
-node tienda.mjs
-# abre http://localhost:8080
-```
-
-Prueba primero a abrir `index.html` con doble clic: la lista sale vacía (error CORS en F12). Con el servidor, sí funciona.
 
 ## Preguntas para probar al agente
 
