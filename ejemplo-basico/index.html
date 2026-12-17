@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Mi tienda</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f4f8; max-width: 600px; margin: 40px auto; }
+    h1   { color: #1a4d8f; }
+    ul   { list-style: none; padding: 0; }
+    li   { background: white; margin: 10px 0; padding: 15px; border-radius: 10px;
+           box-shadow: 0 2px 6px rgba(0,0,0,.1); font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>🛒 Mi tienda</h1>
+  <ul id="lista"></ul>
+  <script>
+    fetch('productos.json')                 // 1. pide los productos
+      .then(r => r.json())                  // 2. los convierte en una lista
+      .then(productos => {                  // 3. los pinta uno a uno
+        const lista = document.getElementById('lista');
+        productos.forEach(p => {
+          lista.innerHTML += `<li>${p.nombre} - ${p.precio} €</li>`;
+        });
+      });
+  </script>
+</body>
+</html>
