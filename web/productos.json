@@ -1,0 +1,16 @@
+[
+  { "id": 1, "nombre": "Portátil Lenovo IdeaPad 15", "categoria": "portátiles", "precio": 549, "stock": 4, "descripcion": "Intel Core i5, 16 GB RAM, SSD 512 GB, pantalla 15,6 pulgadas. Ideal para estudiar y programar." },
+  { "id": 2, "nombre": "Portátil HP Victus Gaming", "categoria": "portátiles", "precio": 899, "stock": 2, "descripcion": "Ryzen 7, 16 GB RAM, tarjeta gráfica RTX 4050, SSD 1 TB. Para juegos y diseño." },
+  { "id": 3, "nombre": "Ratón inalámbrico Logitech M185", "categoria": "periféricos", "precio": 15, "stock": 30, "descripcion": "Ratón sin cables con receptor USB, pila de hasta 12 meses." },
+  { "id": 4, "nombre": "Teclado mecánico Newskill", "categoria": "periféricos", "precio": 49, "stock": 12, "descripcion": "Teclado mecánico en español con luces RGB e interruptores rojos." },
+  { "id": 5, "nombre": "Monitor Samsung 24 pulgadas", "categoria": "monitores", "precio": 129, "stock": 7, "descripcion": "Full HD, 75 Hz, conexión HDMI. Bueno para clase y oficina." },
+  { "id": 6, "nombre": "Monitor LG 27 pulgadas 4K", "categoria": "monitores", "precio": 289, "stock": 0, "descripcion": "Resolución 4K, colores reales, ideal para diseño. AGOTADO, vuelve en enero." },
+  { "id": 7, "nombre": "Raspberry Pi 5 (8 GB)", "categoria": "placas", "precio": 95, "stock": 10, "descripcion": "Mini ordenador para proyectos de robótica, servidores caseros y aprender Linux." },
+  { "id": 8, "nombre": "Disco SSD Kingston 1 TB", "categoria": "almacenamiento", "precio": 69, "stock": 15, "descripcion": "SSD NVMe M.2, hasta 3500 MB/s. Acelera cualquier ordenador." },
+  { "id": 9, "nombre": "Memoria USB SanDisk 64 GB", "categoria": "almacenamiento", "precio": 9, "stock": 50, "descripcion": "Pendrive USB 3.0 para llevar tus trabajos." },
+  { "id": 10, "nombre": "Auriculares Sony con micrófono", "categoria": "audio", "precio": 39, "stock": 20, "descripcion": "Auriculares de diadema con micro, para clases online y videollamadas." },
+  { "id": 11, "nombre": "Webcam Logitech C270", "categoria": "periféricos", "precio": 29, "stock": 8, "descripcion": "Cámara HD 720p con micrófono, se conecta por USB." },
+  { "id": 12, "nombre": "Router TP-Link WiFi 6", "categoria": "redes", "precio": 79, "stock": 5, "descripcion": "Router doble banda WiFi 6, 4 puertos gigabit. Perfecto para practicar redes." },
+  { "id": 13, "nombre": "Cable de red Cat6 (5 metros)", "categoria": "redes", "precio": 6, "stock": 40, "descripcion": "Cable Ethernet RJ45 categoría 6." },
+  { "id": 14, "nombre": "Switch TP-Link 8 puertos", "categoria": "redes", "precio": 22, "stock": 9, "descripcion": "Switch gigabit no gestionable de 8 puertos." }
+]

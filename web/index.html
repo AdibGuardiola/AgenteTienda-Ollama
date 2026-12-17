@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda de clase</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6fa; color: #1d2433; }
+  header { background: #1f4e9c; color: white; padding: 18px 24px; }
+  header h1 { margin: 0; font-size: 1.5rem; }
+  header p { margin: 4px 0 0; opacity: .85; }
+  main { max-width: 1000px; margin: 24px auto; padding: 0 16px;
+         display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+  .tarjeta { background: white; border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .tarjeta h2 { font-size: 1rem; margin: 0 0 6px; }
+  .cat { font-size: .75rem; color: #1f4e9c; text-transform: uppercase; letter-spacing: .05em; }
+  .precio { font-size: 1.4rem; font-weight: 700; margin: 8px 0; }
+  .stock { font-size: .85rem; }
+  .agotado { color: #c0392b; font-weight: 600; }
+  .desc { font-size: .85rem; color: #555; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🛒 Tienda de clase</h1>
+  <p>Estos productos salen de <code>productos.json</code>, el mismo archivo que lee el agente.</p>
+</header>
+<main id="lista"></main>
+<script>
+  if (location.protocol === 'file:') {
+    document.getElementById('lista').innerHTML =
+      '<div class="tarjeta" style="grid-column:1/-1"><h2>⚠️ Así no se abre la tienda</h2>' +
+      '<p>1. Abre PowerShell en la carpeta agente-tienda y escribe: <b>node tienda.mjs</b></p>' +
+      '<p>2. En el navegador entra en: <b>http://localhost:8080</b></p></div>';
+  } else
+  fetch('productos.json')
+    .then(r => r.json())
+    .then(productos => {
+      document.getElementById('lista').innerHTML = productos.map(p => `
+        <div class="tarjeta">
+          <div class="cat">${p.categoria}</div>
+          <h2>${p.nombre}</h2>
+          <div class="precio">${p.precio} €</div>
+          <div class="stock ${p.stock === 0 ? 'agotado' : ''}">
+            ${p.stock === 0 ? 'Agotado' : 'Quedan ' + p.stock}
+          </div>
+          <p class="desc">${p.descripcion}</p>
+        </div>`).join('');
+    });
+</script>
+</body>
+</html>
