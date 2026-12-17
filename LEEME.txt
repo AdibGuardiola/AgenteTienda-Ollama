@@ -1,0 +1,31 @@
+AGENTE DE TIENDA (Ollama + qwen3:4b-instruct)
+=============================================
+
+Qué hay en la carpeta:
+  web/productos.json  -> los productos (cámbialos a tu gusto)
+  web/index.html      -> la página de la tienda
+  tienda.mjs          -> enciende la web en http://localhost:8080
+  agente.mjs          -> el dependiente virtual que responde preguntas
+  config.txt          -> modelo de Ollama y dirección de los productos
+
+Cómo se arranca (no hace falta npm install):
+
+  CONSOLA 1 (PowerShell):
+     cd $HOME\Desktop\agente-tienda
+     node tienda.mjs
+     -> abre http://localhost:8080 en el navegador para ver la tienda
+
+  CONSOLA 2 (otra PowerShell):
+     cd $HOME\Desktop\agente-tienda
+     node agente.mjs
+
+Preguntas para probar:
+  ¿Tenéis portátiles?
+  ¿Qué periféricos hay por menos de 50 euros?
+  ¿Hay monitores 4K?            (está agotado: debe decirlo)
+  ¿Qué categorías vendéis?
+  ¿Quién ganó el Mundial?       (debe decir que solo atiende la tienda)
+
+Para usar OTRA web de productos, cambia PRODUCTOS_URL en config.txt.
+Ejemplo de tienda pública de pruebas (en inglés):
+  PRODUCTOS_URL=https://dummyjson.com/products?limit=0
